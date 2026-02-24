@@ -1,0 +1,61 @@
+.doctors-container {
+  padding: 1.5rem;
+  background-color: var(--background-primary);
+  min-height: 100%;
+  border-radius: 8px;
+}
+
+.doctors-container h2 {
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  font-size: 1.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.doctors-container > button {
+  margin-bottom: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.error-message {
+  color: var(--danger-color);
+  padding: 1rem;
+  background-color: rgba(239, 68, 68, 0.1);
+  border-left: 4px solid var(--danger-color);
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.doctors-container table button {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  margin-right: 0.5rem;
+  background-color: var(--info-color);
+}
+
+.doctors-container table button:hover {
+  background-color: var(--primary-light);
+}
+
+.doctors-container table button.danger {
+  background-color: var(--danger-color);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.doctors-container table button.danger:hover {
+  background-color: #dc2626;
+}
+
+.loading {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  padding: 2rem;
+  text-align: center;
+}
